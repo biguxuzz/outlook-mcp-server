@@ -48,6 +48,30 @@ Add the following to your `MCP_client_config.json` file:
 }
 ```
 
+### Cursor Configuration
+
+For Cursor IDE, add the following to your `mcp.json` file (usually located at `~/.cursor/mcp.json`):
+
+**Important**: First, start the server manually or use a process manager:
+
+```bash
+python outlook_mcp_server_v2.py
+```
+
+Then add this configuration to your `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "outlook_mcp_server": {
+      "url": "http://127.0.0.1:8050/mcp",
+      "connection_id": "outlook_mcp_server"
+    }
+  }
+}
+```
+
+**Note**: Make sure the server is running before Cursor tries to connect. The server must be started with HTTP transport enabled (default).
 
 ## Usage
 
@@ -213,6 +237,31 @@ pip install mcp>=1.2.0 pywin32>=305
   }
 }
 ```
+
+### Конфигурация Cursor
+
+Для Cursor IDE добавьте следующее в ваш файл `mcp.json` (обычно находится в `~/.cursor/mcp.json`):
+
+**Важно**: Сначала запустите сервер вручную или используйте менеджер процессов:
+
+```bash
+python outlook_mcp_server_v2.py
+```
+
+Затем добавьте эту конфигурацию в ваш `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "outlook_mcp_server": {
+      "url": "http://127.0.0.1:8050/mcp",
+      "connection_id": "outlook_mcp_server"
+    }
+  }
+}
+```
+
+**Примечание**: Убедитесь, что сервер запущен перед тем, как Cursor попытается подключиться. Сервер должен быть запущен с включенным HTTP транспортом (по умолчанию).
 
 ## Использование
 
